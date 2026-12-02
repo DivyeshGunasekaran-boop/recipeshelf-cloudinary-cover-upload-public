@@ -30,6 +30,10 @@ npm install
 npm run dev
 ```
 
+Set the Cloudinary credentials in `.env` before uploading a cover. The upload
+accepts JPG and PNG files up to 4 MB and sends them to `recipeshelf/covers`.
+Run `npm test` to verify the upload validation and replacement flow.
+
 Open `http://localhost:5000/health`, then `http://localhost:5000/api/recipes`.
 
 Use Thunder Client or Postman for multipart requests.
